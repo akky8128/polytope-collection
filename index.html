@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>多面体図鑑</title>
+  <meta name="description" content="ユークリッド空間の正多胞体・一様多胞体と、その充填を集めたインタラクティブな図鑑">
+  <meta property="og:title" content="多面体図鑑">
+  <meta property="og:description" content="コクセター図形を操作して、多面体・多胞体のカードを集めよう">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#0b0d12">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <header>
+    <h1>多面体図鑑</h1>
+    <p>ユークリッド空間の多角形・多面体・多胞体と、その充填</p>
+  </header>
+  <nav>
+    <button data-tab="tree" class="on">家系図</button>
+    <button data-tab="editor">図形をつくる</button>
+    <button data-tab="collection">コレクション<span class="badge" hidden></span></button>
+    <button data-tab="regular">シュレーフリ記号</button>
+    <button data-tab="tables">ウィトホフ構成</button>
+  </nav>
+  <main>
+    <div id="tree" class="pane"></div>
+    <div id="editor" class="pane" hidden></div>
+    <div id="collection" class="pane" hidden></div>
+    <div id="regular" class="pane" hidden></div>
+    <div id="tables" class="pane" hidden></div>
+    <aside>
+      <div id="viewer"></div>
+      <div id="info"></div>
+    </aside>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
